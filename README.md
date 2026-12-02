@@ -1,31 +1,76 @@
-# Naveen Bodike — Dark Green Developer Portfolio
+# Naveen Bodike | Developer Portfolio
 
-A responsive, single-page portfolio in a dark developer aesthetic with neon-green accents.
+**Conversational AI Engineer | AI Automation Developer | Backend Engineer**
 
-## Run locally
-Open `index.html` in a browser. For a local server, run:
-```bash
-npx serve .
-```
+Welcome to my professional developer portfolio.
 
-## Personalise before publishing
-1. In `index.html`, replace `YOUR_EMAIL@example.com` with your professional email.
-2. Replace `YOUR_LINKEDIN` with your LinkedIn profile slug.
-3. Add your GitHub link if you want it in the contact/footer area.
-4. Review each project description and only add details or results you can publicly share.
+This portfolio showcases my technical expertise, selected projects, engineering capabilities, and experience building automation-driven applications and AI-powered solutions.
 
-## Actual website visitor counter (GoatCounter)
-The visitor number is intentionally shown as `—` until a real counter is configured.
-1. Create a free site at https://www.goatcounter.com/.
-2. Choose your site code.
-3. In `index.html`, replace `YOUR_GOATCOUNTER_CODE` in the `data-goatcounter` script URL.
-4. Publish the site. The footer will query GoatCounter's public total counter endpoint and show the actual total when available.
+I focus on developing practical technology solutions that connect business requirements with scalable software engineering.
 
-Do not replace this with a made-up number. The mockup stats from design concepts are not real analytics.
+## Professional Expertise
 
-## Publish
-Upload the folder contents to GitHub Pages, Netlify, Vercel, or your preferred static hosting provider. No build step is required.
+- **Conversational AI:** WhatsApp Business API, chatbot integrations, conversational workflows.
+- **AI & LLM Integration:** LLM API integration, prompt engineering, AI-powered application development.
+- **Backend Engineering:** Node.js, TypeScript, NestJS, REST APIs.
+- **Automation Engineering:** Workflow automation, API integrations, webhooks, business process automation.
+- **Database & Integration:** Database management, API communication, third-party service integrations.
+- **Project Delivery:** Technical leadership, client coordination, and development team collaboration.
 
-## Notes
-- Project artwork is CSS illustration, not client screenshots.
-- The portfolio uses only the experience and project/use-case details supplied for this profile. Verify wording before publishing.
+## Featured Work
+
+Explore selected projects, technical implementations, and practical use cases demonstrating my engineering capabilities.
+
+Areas of focus include:
+
+- Conversational AI and WhatsApp automation.
+- AI-powered voice interview applications.
+- Backend services and API integrations.
+- Business workflow automation.
+- Full-stack application development.
+
+## Technology Stack
+
+**Backend:** Node.js, TypeScript, NestJS, REST APIs
+
+**AI & Automation:** LLM APIs, Prompt Engineering, WhatsApp Business API, Webhooks
+
+**Frontend:** HTML5, CSS3, JavaScript, Angular
+
+**Database:** Relational database concepts, TypeORM
+
+**Tools:** Git, GitHub, API integration tools
+
+## Portfolio Features
+
+- Modern responsive design.
+- Professional project showcase.
+- Technical skills and experience overview.
+- Direct contact and professional networking links.
+- Visitor analytics integration.
+
+## Technology Behind This Portfolio
+
+Built using:
+
+- HTML5
+- CSS3
+- JavaScript
+- Responsive design principles
+
+No framework or build process is required.
+
+## Connect With Me
+
+I am interested in opportunities involving Conversational AI, AI Automation, AI-powered applications, backend engineering, and technology consulting.
+
+- **LinkedIn:** https://www.linkedin.com/in/naveenbodike 
+- **Email:** naveenbodike@gmail.com
+- **Portfolio:** https://naveencode819.github.io/naveen-portfolio/
+
+For professional opportunities, collaborations, and technical discussions, feel free to connect.
+
+---
+
+**Naveen Bodike**  
+Building practical software solutions through AI, automation, and engineering.
